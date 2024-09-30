@@ -14,3 +14,19 @@
 
 ## AplicationDbContext
 
+# Controller
+
+## EmprestimoController.cs
+
+# View
+
+## Emprestimo
+
+### index.cshtml
+
+## Shared
+
+### _Layout.cshtml
+
+
+
