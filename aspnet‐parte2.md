@@ -8,6 +8,8 @@
 
 ### Editar.cshtml
 
+### Excluir.cshtml
+
 # Controllers
 
 ## EmprestimoController
