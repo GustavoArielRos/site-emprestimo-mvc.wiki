@@ -1,3 +1,5 @@
+# Instalar o Newtonsoft.Json
+
 # Dto
 
 ## UsuarioLoginDto
@@ -6,11 +8,19 @@
 
 ## Login
 
-### Index.cshtml
+### Login.cshtml
+
+## Shred
+
+### Layout.cshtml
+
+### _layoutDeslogada.cshtml
 
 # Controller
 
 ## LoginController
+
+## EmprestimoController
 
 # Services
 
@@ -31,4 +41,14 @@
 ### ISessaoInterface
 
 ### SessaoService
+
+# Program.cs
+
+* o cookie é uma ferramenta útil para armazenar informações do usuário em aplicação web
+* usado para autenticação, personalização, rastreamento e armazenamnto entre solicitações http
+
+# Home
+
+## Index
+
 
